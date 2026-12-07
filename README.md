@@ -1,5 +1,10 @@
 # tidypod
 
+> [!IMPORTANT]
+> tidypod is superseded by [odsp](https://github.com/viniciusoike/odsp), which
+> covers the same São Paulo Origin-Destination Survey data and adds the 2023
+> wave. This repository is archived and no longer maintained.
+
 # Overview
 
 This is a repository for the {tidypod} package. This package offers helper functions to read the microdata from São Paulo's Origin Destination Survey. It also offers an easy alternative to quickly import socioeconomic and travel data aggregated at the OD zones level. Currently, the package supports only the most recent 2017 OD survey.
